@@ -12,5 +12,3 @@ def clean_data():
     cleaned_data = cleaned_data[cleaned_data[8] == False]
     
     return cleaned_data
-
-print(clean_data())
