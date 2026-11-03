@@ -507,6 +507,23 @@ The software is not intended for operational or safety-critical air traffic cont
 
 ---
 
+## Development Assistance
+
+OpenAI ChatGPT was used only as a review and feedback tool during this project.
+
+The assistance included:
+- reviewing the existing code;
+- checking the overall project structure;
+- identifying possible issues or inconsistencies;
+- suggesting improvements where necessary;
+- reviewing the conflict-detection logic;
+- providing feedback on the final implementation;
+- assisting with the presentation and documentation of the project on GitHub.
+
+The project code and implementation were developed independently, while ChatGPT was used primarily for verification and review.
+
+---
+
 # Future Improvements
 
 Possible future extensions include:
@@ -522,12 +539,3 @@ Possible future extensions include:
 - integration with radar tracking algorithms
 - Kalman filtering
 - conflict resolution suggestions
-
----
-
-## Author
-
-**Matei Rînciog**
-
-Aerospace Engineering student — Systems of Propulsion  
-Python and aerospace engineering portfolio project
